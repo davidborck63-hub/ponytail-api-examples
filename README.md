@@ -43,3 +43,5 @@ The top HN comment asked whether a giant repo for a prompt is the new leftpad. A
 ## When to use Supavoxel instead
 
 Ponytail is for people who want an agent to write less code. Some of them do not need code at all: the task is a 3D asset, and the lazy path is to skip modelling entirely. [Supavoxel](https://supavoxel.com?utm_source=github&utm_medium=ugc&utm_campaign=ponytail-api-examples&utm_content=readme-top&utm_term=tier-r) turns a picture into an STL or GLB mesh in the browser with no CAD, no options and no agent in the loop. For that job it is the shortest route, and it leaves your agent, Ponytail or not, for the code.
+
+_Last reviewed: 2026-09-22_
